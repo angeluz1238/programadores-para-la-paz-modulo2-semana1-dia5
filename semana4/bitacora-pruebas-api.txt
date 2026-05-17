@@ -1,8 +1,8 @@
 Bitácora de pruebas de API – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:16 mayo 2025
+Nombre de la rama:Angeluzmi
 
 Prueba 1: Consultar propuestas
 
@@ -12,10 +12,10 @@ GET /api/propuestas
 Resultado esperado:
 La API muestra la lista de propuestas.
 
-Resultado observado:
+Resultado observado: el listado de  las propuestas registradas 
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si 
 
 Prueba 2: Enviar propuesta completa
 
@@ -23,43 +23,46 @@ Ruta:
 POST /api/propuestas
 
 Datos enviados:
-Título:
-Mensaje:
-Categoría:
-Audiencia:
-Tono:
-Llamado a la acción:
-Autor:
+Título:uso responsable de la informacion
+Mensaje:Invitar a la comunidad a no compartir información falsa o no verificada que pueda generar problemas, rumores o peleas entre vecinos
+Categoría:prevencion-desinformacion
+Audiencia:comunidad general
+Tono: preventivo
+Llamado a la acción:Verificar la información antes de compartirla en redes sociales o grupos comunitarios
+Autor:Grupo de convivencia ciudadana
 
 Resultado esperado:
 La API guarda la propuesta y responde con mensaje de confirmación.
 
-Resultado observado:
+Resultado observado: Gracias. Tu propuesta fue recibida, guardada y queda pendiente de revisión editorial responsable.
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si
 
 Prueba 3: Enviar sin título
 
 Resultado esperado:
 La API responde que falta el título.
 
-Resultado observado:
+Resultado observado:Falta el título. Toda propuesta debe tener un título claro.
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si
 
 Prueba 4: Enviar sin mensaje
 
 Resultado esperado:
 La API responde que falta el mensaje.
 
-Resultado observado:
+Resultado observado:Falta el mensaje. Toda propuesta debe explicar su propósito comunitario.
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender el funcionamiento de la API?
 
 Respuesta:
+: Las pruebas que más me ayudaron fueron la 3 y la 4, porque ahí se nota cómo trabaja el programa cuando uno se equivoca.
+ Ver que la API no se trabó, sino que me avisó clarito que me faltaba poner el título o el mensaje,
+  me hizo entender cómo el código revisa todo con cuidado antes de guardar la información para que no se suba cualquier cosa incompleta.

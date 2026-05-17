@@ -1,61 +1,63 @@
 Guion narrativo final – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:16 mayo del 2026
+Nombre de la rama:Angeluzmi
 
 Título de la herramienta o sección comunitaria:
 
-Respuesta:
+Respuesta: red comunitaria de informacion segura "la luz ante la desinformacion".
 
 1. Narrativa digital
 
 ¿Qué necesidad comunitaria atiende esta herramienta?
 
-Respuesta:
+Respuesta: Esta herramienta ayuda a prevenir la desinformación y los conflictos causados por cadenas falsas o rumores en redes sociales y grupos comunitarios.
 
 2. Audiencia
 
 ¿A quién va dirigida?
 
-Respuesta:
+Respuesta:Va dirigida a toda la comunidad, especialmente a personas que usan grupos de WhatsApp y redes sociales.
 
 3. Tono
 
 ¿Qué tono debe usar la comunicación?
 
-Respuesta:
+Respuesta:informativo, preventivo, respetuoso
 
 4. Llamado a la acción
 
 ¿Qué debe hacer la comunidad después de leer o usar esta herramienta?
 
-Respuesta:
+Respuesta:La comunidad debe verificar la información antes de compartirla y reportar mensajes falsos o engañosos.
 
 5. Lenguaje responsable y no estigmatizante
 
 ¿Cómo se evitarán mensajes ofensivos, alarmistas, excluyentes o que refuercen prejuicios?
 
-Respuesta:
+Respuesta:Se revisarán los mensajes antes de publicarlos y no se permitirá contenido ofensivo, discriminatorio o que genere miedo entre personas.
 
 6. Reglas editoriales mínimas
 
 Escribe tres reglas que debe cumplir un mensaje antes de publicarse.
 
-Regla 1:
+Regla 1:Toda publicación debe tener información verificable.
 
-Regla 2:
+Regla 2:No se permiten insultos ni ataques personales.
 
-Regla 3:
+Regla 3:Los mensajes deben tener lenguaje claro y respetuoso.
 
 7. Mensaje principal
 
 Escribe un mensaje breve para presentar la herramienta a la comunidad.
 
-Respuesta:
+Respuesta:¿Te llegó un mensaje raro al grupo del barrio y no sabes si es verdad? ¡No lo compartas todavía! En" la luz ante la desinformacion" revisamos la información entre todos para frenar los rumores. 
+Cuidemos la paz de nuestra comunidad compartiendo solo la verdad.
 
 8. Respuesta de confirmación
 
 Escribe una respuesta clara para una persona que envía una propuesta.
 
-Respuesta:
+Respuesta:¡Hola! Qué bueno que nos escribes. Ya guardamos tu mensaje con cuidado. Lo vamos a leer bien para revisar que todo esté en orden y con respeto,
+ y muy pronto te avisamos para que lo veas publicado. ¡Muchas gracias por ayudar a cuidar la comunidad.

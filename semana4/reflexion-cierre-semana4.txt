@@ -1,8 +1,8 @@
 Reflexión de cierre – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:16 mayo 2026
+Nombre de la rama:Angeluzmi
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
@@ -30,3 +30,11 @@ En tu respuesta menciona al menos cuatro de estas ideas:
 - cultura de paz
 
 Respuesta:
+Esta semana aprendí que la programación y la comunicación digital van de la mano para que las cosas 
+funcionen bien.  Con el comando fetch y las promesas, el sistema espera la información de la comunidad,
+ y cuando todo sale bien, el then organiza los datos en pantalla en un formato llamado JSON. 
+ Si ocurre un error, el catch entra para avisar lo que pasó con un lenguaje responsable y sin culpar a nadie.
+ También entendí que las validaciones en el código funcionan como un filtro para evitar que se envíen 
+ mensajes incompletos, chismes o insultos. Así, combinando el código con la responsabilidad al comunicar,
+se crea una herramienta útil que apoya la participación ciudadana y ayuda a mantener una convivencia tranquila
+y una cultura de paz en la comunidad.

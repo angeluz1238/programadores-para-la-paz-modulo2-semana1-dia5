@@ -1,51 +1,55 @@
 Plan corto de métricas ciudadanas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:16 mayo 2026
+Nombre de la rama:Angeluzmi
 
 Una métrica ciudadana es un dato sencillo que ayuda a hacer seguimiento sin invadir la privacidad.
 
 1. ¿Qué se quiere observar?
 
-Respuesta:
+Respuesta:Se quiere observar cómo participa la comunidad y cómo se manejan las propuestas e información.
 
 2. Métrica 1:
 Ejemplo: número de propuestas recibidas.
 
-Respuesta:
+Respuesta: cantidad de propuestas recibidas.
 
 3. ¿Cada cuánto se revisará esta métrica?
 Ejemplo: semanal, quincenal, mensual.
 
-Respuesta:
+Respuesta:quincenal
 
 4. ¿Qué decisión puede tomar la comunidad con esta información?
 
-Respuesta:
+Respuesta:: Si ven que llegan poquitas propuestas, el comité del barrio puede decidir salir a las calles,
+ hacer perifoneo o explicar mejor en las juntas cómo usar la aplicación para que más gente se anime a participar.
 
 5. Métrica 2:
 Ejemplo: número de propuestas por categoría.
 
-Respuesta:
+Respuesta:Cuántas propuestas llegan de cada tema (por ejemplo, cuántas de seguridad, cuántas de chismes/desinformación y cuántas de eventos).
 
 6. ¿Cómo ayuda esta métrica a organizar mejor la participación?
 
-Respuesta:
+Respuesta:Ayuda a saber qué temas son más importantes para la comunidad y organizar mejor las actividades.
 
 7. Métrica 3:
 Ejemplo: número de mensajes que requieren revisión editorial.
 
-Respuesta:
+Respuesta:Número de mensajes que fueron rechazados o que se tuvieron que corregir por tener groserías, insultos o información falsa.
 
 8. ¿Qué datos personales NO se deben recolectar para estas métricas?
 
-Respuesta:
+Respuesta:No se deben guardar nombres completos, números de cédula o identidad, direcciones de las casas, números de teléfono privados, ni contraseñas.
+ 
 
 9. ¿Cómo se relacionan las métricas con transparencia y rendición de cuentas?
 
-Respuesta:
+Respuesta:Porque los números no mienten. Al mostrarle a todo la comunidad las cuentas claras (cuántas ideas llegaron y qué se hizo con ellas),
+ las personas ven que los encargados están trabajando correctamente, que no se esconden datos y que se respeta la voz de la comunidad
 
 10. Escribe un compromiso de uso responsable de métricas:
 
-Respuesta:
+Respuesta:Nos comprometemos a usar estos números solo para mejorar el barrio y ayudar a las personas.
+ Prometemos cuidar los datos de todos, no andar de curiosos con la información privada de nadie y publicar siempre la verdad de forma limpia y transparente."

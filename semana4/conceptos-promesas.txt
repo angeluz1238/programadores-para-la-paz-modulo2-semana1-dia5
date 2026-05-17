@@ -1,47 +1,52 @@
 Conceptos básicos de promesas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:AngelUZ millan alvarez
+Fecha:16 mayo 2026
+Nombre de la rama:Angeluzmi
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta:Es como cuando un amigo te dice: "Te juro que mañana te devuelvo tu cuaderno". El código te asegura que te va a dar un resultado en el futuro. 
+Mientras esperas, la promesa está pendiente; al final, o te cumple trayéndote los datos, o te falla y te dice por qué no pudo.
 
 2. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta:Porque ir a buscar información a internet toma tiempo. 
+fetch no puede entregar los datos inmediatamente, entonces devuelve una promesa mientras espera la respuesta del servidor.
+ejemplo: Sigue haciendo lo tuyo, yo me quedo esperando la información y apenas llegue, te aviso".
 
 3. ¿Qué significa esperar una respuesta del servidor?
 
-Respuesta:
+Respuesta: exacto , como la pregunta lo menciona esperar que el servidor procese la solicitud , la busque y me devuelva un resultado.
 
 4. ¿Qué hace .then()?
 
-Respuesta:
+Respuesta:se ejecuta cuando todo salió bien y la información ya llegó correctamente. si la informacion no es clara ,no tuvo respuesta este no se ejecuta.
 
 5. ¿Qué hace .catch()?
 
-Respuesta:
+Respuesta: todo lo contrario de then ,  se ejecuta cuando la informacion es erronea , si el servidor falla o no hay internet, informa que algo salio mal.
 
 6. ¿Qué diferencia hay entre una respuesta exitosa y un error?
 
-Respuesta:
+Respuesta:La respuesta exitosa significa que todo funcionó bien. Un error significa que ocurrió un problema al enviar o recibir la información.
 
 7. ¿Qué hace respuesta.json() en esta práctica?
 
-Respuesta:
+Respuesta:Convierte la respuesta del servidor en datos que JavaScript puede entender y usar.
 
 8. ¿Qué pasa si el servidor no está funcionando?
 
-Respuesta:
+Respuesta:La página no puede conectarse y aparece un error porque no llega ninguna respuesta.
 
 9. ¿Por qué una plataforma comunitaria debe mostrar errores comprensibles?
 
-Respuesta:
+Respuesta:Porque las personas necesitan entender qué pasó y qué deben corregir sin confundirse.
 
 10. ¿Cómo se relacionan promesas, fetch y API?
 
-Respuesta:
+Respuesta:Trabajan en equipo: la API es el camino o la puerta del servidor donde están los datos de la comunidad; 
+fetch es el mensajero que mandas a esa puerta para recogerlos; y la promesa es el papelito que te da el mensajero para asegurarte que va a volver con la respuesta,
+ ya sea con las propuestas listas o con un aviso de que la puerta estaba cerrada.

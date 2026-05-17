@@ -1,8 +1,8 @@
 Modelo de datos tipo message – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeuz Millan Alvarez
+Fecha:16  mayo 2026
+Nombre de la rama:Angeluzmi
 
 Un mensaje comunitario debe tener una estructura clara antes de publicarse o guardarse.
 
@@ -83,3 +83,7 @@ Explica con tus palabras:
 ¿Por qué este modelo ayuda a organizar mejor la información comunitaria?
 
 Respuesta:
+Este modelo ayuda porque funciona como la lista de las compras o un formato que todos deben llenar por igual.
+
+Si cada persona entregara sus ideas como quisiera (unos en un papelito roto, otros con puras quejas, otros sin poner su nombre), leerlas sería un desorden total. 
+Al obligar a que toda propuesta tenga título, mensaje, categoría y pase por las reglas de respeto, el sistema se asegura de que solo se guarde información útil, limpia y que sirva para ayudar a la comunidad, dejando fuera los chismes, las groserías y los datos incompletos.

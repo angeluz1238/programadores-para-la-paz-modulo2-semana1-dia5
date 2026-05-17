@@ -1,8 +1,8 @@
 Registro de depuración con IA – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:16 mayo 2026
+Nombre de la rama:Angeluzmi
 
 Importante:
 La IA puede apoyar la depuración, pero toda sugerencia debe revisarse, entenderse y probarse antes de aceptarse.
@@ -10,32 +10,33 @@ La IA puede apoyar la depuración, pero toda sugerencia debe revisarse, entender
 1. Error o duda técnica revisada:
 Ejemplos: no funciona fetch, no carga la API, error en JSON, el formulario no envía, el servidor no inicia.
 
-Respuesta:
+Respuesta: No entendía por qué mi código no mostraba los datos que venían desde una API usando fetch en la página.
 
 2. Pregunta formulada a la IA:
 
-Respuesta:
+Respuesta:¿Por qué no aparecen los datos cuando uso fetch para conectarme a una API?
 
 3. Resumen de la sugerencia recibida:
 
-Respuesta:
+Respuesta:La IA me explicó que fetch trae los datos desde una API,
+ pero esos datos llegan en un formato que todavía no se puede leer directo, por eso hay que convertirlos a JSON para poder usarlos.
 
 4. ¿Qué parte de la sugerencia entendiste?
 
-Respuesta:
+Respuesta:: Entendí que los datos no se pueden usar directamente y que hay que convertirlos primero para poder mostrarlos en la página.
 
 5. ¿Qué cambio aplicaste?
 
-Respuesta:
+Respuesta:revisé mi código y agregué la conversión a JSON con .json() y verifiqué que el fetch estuviera bien escrito.
 
 6. ¿Cómo probaste que funcionó?
 
-Respuesta:
+Respuesta:Volví a ejecutar el programa en el navegador y comprobé que ahora sí aparecían los datos de la API en la pantalla.
 
 7. ¿Qué aprendiste de la depuración?
 
-Respuesta:
+Respuesta:a: Aprendí que los errores pueden ser pequeños detalles como olvidar convertir la respuesta o escribir mal una parte del código.
 
 8. ¿La IA resolvió todo o necesitaste verificar por tu cuenta?
 
-Respuesta:
+Respuesta:La IA me ayudó a entender el problema, pero yo tuve que revisar el código y probar varias veces hasta confirmar que funcionara correctamente.
